@@ -1,0 +1,42 @@
+Python
+
+pycache/
+*.pyc
+*.pyo
+*.pyd
+
+Virtual environment
+
+.venv/
+venv/
+
+Environment variables
+
+.env
+
+Jupyter
+
+.ipynb_checkpoints
+
+OS files
+
+.DS_Store
+Thumbs.db
+
+Logs
+
+*.log
+
+Streamlit
+
+.streamlit/
+
+IDE
+
+.vscode/
+.idea/
+
+Data files (optional)
+
+*.sqlite3
+*.db
